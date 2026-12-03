@@ -1,0 +1,10 @@
+# Blender automatic backups
+*.blend1
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Local configuration and generated previews
+mise.local.toml
+.DS_Store
